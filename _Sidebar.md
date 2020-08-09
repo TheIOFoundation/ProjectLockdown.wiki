@@ -15,10 +15,10 @@
 [HowItWorks]: https://github.com/Code-for-All/lockdown/wiki/How-it-works
 [HowToUse]: https://github.com/Code-for-All/lockdown/wiki/How-to-use
 [HowParticipate]: https://github.com/Code-for-All/lockdown/wiki/How-to-participate
-[VoicesFromTheAgora]: https://github.com/Code-for-All/lockdown/wiki/Voices-from-the-Agora
+[VoicesFromTheAgora]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Voices-from-the-Agora
 [Roadmap]: https://github.com/Code-for-All/lockdown/wiki/Project-Roadmap
 [FAQ]: https://github.com/Code-for-All/lockdown/wiki/FAQ
-[About]: https://github.com/Code-for-All/lockdown/wiki/About
+[About]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/About
 
 [Transparency]: https://github.com/Code-for-All/lockdown/wiki/Policies#transparency-policy
 [Territories]: https://github.com/Code-for-All/lockdown/wiki/Policies#territories-policy
