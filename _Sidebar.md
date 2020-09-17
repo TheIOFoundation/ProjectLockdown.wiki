@@ -1,3 +1,6 @@
+![Powered by project Galileo](https://user-images.githubusercontent.com/9198668/93510632-1c902800-f954-11ea-9c99-16331c5ea723.png)
+
+
 # Main
 * [Home][home]
 * [How it works][HowItWorks]
@@ -26,4 +29,3 @@
 [Data & Privacy]: https://github.com/Code-for-All/lockdown/wiki/Policies#data--privacy-policy
 
 
-![Powered by project Galileo](https://user-images.githubusercontent.com/9198668/93510632-1c902800-f954-11ea-9c99-16331c5ea723.png)
