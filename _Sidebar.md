@@ -8,14 +8,19 @@
 * [About][About]
 
 # <img src="https://user-images.githubusercontent.com/9198668/94664656-bb962600-033d-11eb-87f6-d26358650532.png" alt="Database" title="Database" xwidth="100" height="15" /> Database
+* [Getting Started][GettingStartedDB]
 
 # <img src="https://user-images.githubusercontent.com/9198668/94660914-e92ca080-0338-11eb-94ed-72817fadbd2c.png" alt="Data Entry Interface" title="Data Entry Interface" xwidth="100" height="15" /> Data E. Interface
+* [Getting Started][GettingStartedDEI]
 
 # <img src="https://user-images.githubusercontent.com/9198668/94660909-e7fb7380-0338-11eb-9fc4-e76ecacd4c34.png" alt="API" title="API" xwidth="100" height="15" /> API
+* [Getting Started][GettingStartedAPI]
 
 # <img src="https://user-images.githubusercontent.com/9198668/94660918-e9c53700-0338-11eb-9a6b-0fda5063301b.png" alt="Mapping Platform" title="Mapping Platform" xwidth="100" height="15" /> Mapping Platform
+* [Getting Started][GettingStartedMP]
 
 # <img src="https://user-images.githubusercontent.com/9198668/94660919-e9c53700-0338-11eb-96e4-dd85b22350bf.png" alt="Website" title="Website" xwidth="100" height="15" /> Website
+* [Getting Started][GettingStartedWEB]
 
 # <img src="https://user-images.githubusercontent.com/9198668/94669909-775a5400-0344-11eb-87dc-2d8473ab44a4.png" alt="Policies" title="Policies" xwidth="100" height="15" /> Policies
 * [Transparency][Transparency]
@@ -31,6 +36,18 @@
 [Roadmap]: https://github.com/Code-for-All/lockdown/wiki/Project-Roadmap
 [FAQ]: https://github.com/Code-for-All/lockdown/wiki/FAQ
 [About]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/About
+
+[GettingStartedDB]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/%5BBack-End%5D-Database-(DB)
+
+[GettingStartedDEI]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/%5BBackOffice%5D-Data-Entry-Interface-(DEI)
+
+[GettingStartedAPI]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/%5BBackEnd%5D-Open-Data-API-(API)
+
+[GettingStartedMP]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/%5BFrontEnd%5D-Mapping-Platform-(MP)
+
+[GettingStartedWEB]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/%5BFrontEnd%5D-Website-(WEB)
+
+
 
 [Transparency]: https://github.com/Code-for-All/lockdown/wiki/Policies#transparency-policy
 [Territories]: https://github.com/Code-for-All/lockdown/wiki/Policies#territories-policy
