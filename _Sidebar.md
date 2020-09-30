@@ -7,6 +7,16 @@
 * [Voices from the Agora][VoicesFromTheAgora]
 * [About][About]
 
+# Database
+
+# Data Entry Interface
+
+# API
+
+# Mapping Platform
+
+# Website
+
 # Policies
 * [Transparency][Transparency]
 * [Territories][Territories]
