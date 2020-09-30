@@ -7,15 +7,15 @@
 * [Voices from the Agora][VoicesFromTheAgora]
 * [About][About]
 
-# Database
+# <img src="https://user-images.githubusercontent.com/9198668/94664656-bb962600-033d-11eb-87f6-d26358650532.png" alt="Database" title="Database" xwidth="100" height="25" /> Database
 
-# Data Entry Interface
+# <img src="https://user-images.githubusercontent.com/9198668/94660914-e92ca080-0338-11eb-94ed-72817fadbd2c.png" alt="Data Entry Interface" title="Data Entry Interface" xwidth="100" height="25" /> Data Entry Interface
 
-# API
+# <img src="https://user-images.githubusercontent.com/9198668/94660909-e7fb7380-0338-11eb-9fc4-e76ecacd4c34.png" alt="API" title="API" xwidth="100" height="25" /> API
 
-# Mapping Platform
+# <img src="https://user-images.githubusercontent.com/9198668/94660918-e9c53700-0338-11eb-9a6b-0fda5063301b.png" alt="Mapping Platform" title="Mapping Platform" xwidth="100" height="25" /> Mapping Platform
 
-# Website
+# <img src="https://user-images.githubusercontent.com/9198668/94660919-e9c53700-0338-11eb-96e4-dd85b22350bf.png" alt="Website" title="Website" xwidth="100" height="25" /> Website
 
 # Policies
 * [Transparency][Transparency]
