@@ -40,16 +40,16 @@
 [GettingStartedDB]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/%5BBack-End%5D-Database-(DB)
 
 
-[GettingStartedDEI]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/%5BBackOffice%5D-Data-Entry-Interface-(DEI)
+[GettingStartedDEI]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/%5BBack-Office%5D-Data-Entry-Interface-(DEI)
 
 
-[GettingStartedAPI]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/%5BBackEnd%5D-Open-Data-API-(API)
+[GettingStartedAPI]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/%5BBack-End%5D-Open-Data-API-(API)
 
 
-[GettingStartedMP]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/%5BFrontEnd%5D-Mapping-Platform-(MP)
+[GettingStartedMP]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/%5BFront-End%5D-Mapping-Platform-(MP)
 
 
-[GettingStartedWEB]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/%5BFrontEnd%5D-Website-(WEB)
+[GettingStartedWEB]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/%5BFront-End%5D-Website-(WEB)
 
 
 
