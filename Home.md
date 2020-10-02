@@ -17,14 +17,14 @@
 # Introduction
 Project Lockdown is a non-partisan, civic tech project that started with the objective of reflecting the different policies that governments are undertaking during the COVID-19 crisis by mapping them and measuring a number of relevant metrics.
 
-As the project grows, it is transforming into a broader Rights Observatory platform where policies are analyzed from the perspective of their potential impact on Human and Digital Rights. The objective is to give an overview of thematic policies worldwide to inform citizens and assist journalists and Human Rights defenders in their reporting and oversight tasks.
+As the project grows, it is transforming into a broader Rights Observatory platform where different thematic policies are analyzed from the perspective of their potential impact on Human and Digital Rights. The objective is to give an overview of policies worldwide to inform citizens and assist journalists and Human Rights defenders in their reporting and oversight tasks.
 
-Project Lockdown does **NOT** make predictions. It identifies official pronouncement sources (see [[Sources Policy|https://github.com/Code-for-All/lockdown/wiki/Policies#sources-policy]]) to establish the [Non-Pharmaceutical Interventions (NPIs)](https://www.cdc.gov/nonpharmaceutical-interventions/index.html) undertaken worldwide by government bodies for their territories. Any mapping extending into the future is only a reflection of such pronouncements.
+Project Lockdown does **NOT** make predictions. It identifies official pronouncement sources (see [[Sources Policy|https://github.com/Code-for-All/lockdown/wiki/Policies#sources-policy]]) to establish the which policies are undertaken worldwide by government bodies for their territories. Any mapping extending into the future is only a reflection of such pronouncements.
 
 <a href="#top">Back to top</a>
 
 # Background perspective
-In its current iteration, Project Lockdown measures COVID-19 related [NPIs](https://www.cdc.gov/nonpharmaceutical-interventions/index.html) from the perspective of their observance of internationally recognized Human Rights treaties such as the [Universal Declaration of Human Rights (UDHR)](https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights).
+In its current iteration, Project Lockdown offers one Dataset mapping COVID-19 [NPIs](https://www.cdc.gov/nonpharmaceutical-interventions/index.html) from the perspective of their observance of internationally recognized Human Rights treaties such as the [Universal Declaration of Human Rights (UDHR)](https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights).
 Each NPI data point is considered and codified based on whether a certain Right is being observed at a certain point in time or not. In this way, the ensemble of recorded data points illustrates the effects of the COVID-19 crisis on people's Rights.
 
 Future datasets that are under development include Contact Tracing Apps, Immigration, and National Digital Identity initiatives.
