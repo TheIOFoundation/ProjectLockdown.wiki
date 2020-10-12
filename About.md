@@ -112,6 +112,12 @@ The IO Foundation would like to thank the following organizations for their supp
 |[Kualo](https://www.kualo.com/) | [Start.me](https://Start.me) | [Zapier](https://zapier.com/)| [Dataedo](https://dataedo.com/)|[Postman](https://www.Postman.com/)|[BASAAS](https://www.BASAAS.com/)|[hotjar](https://hotjar.com/)|
 
 
+
+| <img src="https://user-images.githubusercontent.com/9198668/95779700-11cf7580-0cfd-11eb-841b-0eb78cfa4c08.jpg" alt="Time is Ltd." title="Time is Ltd." width="100" height="100" /> | 
+|:----------------------------------------------------------------:|
+|[Time is Ltd.](https://www.timeisltd.com/org-chart) |
+
+
 <a href="#top">Back to top</a>
 
 
