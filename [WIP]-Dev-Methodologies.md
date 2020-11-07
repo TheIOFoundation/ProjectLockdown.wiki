@@ -24,3 +24,5 @@ Comment using
     "ajv": "JSON-Schema Validator for validation of API data"
   }
 }
+
+Source: https://stackoverflow.com/questions/14221579/how-do-i-add-comments-to-package-json-for-npm-install
