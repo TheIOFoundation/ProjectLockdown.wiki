@@ -113,9 +113,9 @@ The IO Foundation would like to thank the following organizations for their supp
 
 
 
-| <img src="https://user-images.githubusercontent.com/9198668/95779700-11cf7580-0cfd-11eb-841b-0eb78cfa4c08.jpg" alt="Time is Ltd." title="Time is Ltd." width="100" height="100" /> | <img src="https://user-images.githubusercontent.com/9198668/98855995-e2e12680-2497-11eb-8686-89e7f32fa802.png" alt="ZenHub" title="ZenHub" width="100" height="100" /> | 
-|:----------------------------------------------------------------:|:----------------------------------------------------------------:|
-|[Time is Ltd.](https://www.timeisltd.com/org-chart) |[ZenHub](https://www.zenhub.com/) |
+| <img src="https://user-images.githubusercontent.com/9198668/95779700-11cf7580-0cfd-11eb-841b-0eb78cfa4c08.jpg" alt="Time is Ltd." title="Time is Ltd." width="100" height="100" /> | <img src="https://user-images.githubusercontent.com/9198668/98855995-e2e12680-2497-11eb-8686-89e7f32fa802.png" alt="ZenHub" title="ZenHub" width="100" height="100" /> | <img src="https://user-images.githubusercontent.com/9198668/99143570-79c90100-2699-11eb-824b-2bc9167e73b3.jpg" alt="European Innovation Council" title="European Innovation Council" width="100" height="100" /> | 
+|:----------------------------------------------------------------:|:----------------------------------------------------------------:|:----------------------------------------------------------------:|
+|[Time is Ltd.](https://www.timeisltd.com/org-chart) |[ZenHub](https://www.zenhub.com/) |[European Innovation Council](https://ec.europa.eu/research/eic/index.cfm) |
 
 
 <a href="#top">Back to top</a>
