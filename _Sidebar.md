@@ -15,6 +15,7 @@
 * [CI/CD][CICD]
 * [Back End][BackEnd]
 * [Font End][FrontEnd]
+* [UX/UI][UXUI]
 
 # <img src="https://user-images.githubusercontent.com/9198668/94664656-bb962600-033d-11eb-87f6-d26358650532.png" alt="Database" title="Database" xwidth="100" height="15" /> Database
 * [Getting Started][GettingStartedDB]
@@ -63,6 +64,7 @@
 [CICD]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/CI-CD-Guidelines
 [BackEnd]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Back-End-Guidelines
 [FrontEnd]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Front-End-Guidelines
+[UXUI]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Design-Guidelines
 
 [GettingStartedBO]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Back-Office-(BO)
 [Sources]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Sources
