@@ -84,9 +84,8 @@
 
 
 
-[Transparency]: https://github.com/Code-for-All/lockdown/wiki/Policies#transparency-policy
-[Territories]: https://github.com/Code-for-All/lockdown/wiki/Policies#territories-policy
-[Sources]: https://github.com/Code-for-All/lockdown/wiki/Policies#sources-policy
-[Data & Privacy]: https://github.com/Code-for-All/lockdown/wiki/Policies#data--privacy-policy
-
+[Transparency]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#transparency--accountability
+[Territories]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#territories
+[Sources]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#sources
+[Data & Privacy]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#data--privacy
 
