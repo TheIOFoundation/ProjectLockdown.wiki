@@ -7,6 +7,12 @@
 * [Voices from the Agora][VoicesFromTheAgora]
 * [About][About]
 
+# <img src="https://user-images.githubusercontent.com/9198668/100748587-75813f80-341e-11eb-8c03-7e5c89d311be.png" alt="Start" title="Dev Guidelines" xwidth="100" height="15" />  Dev Guidelines
+* [General considerations][GeneralConsiderations]
+* [CI/CD][CICD]
+* [Back End][BackEnd]
+* [Font End][FrontEnd]
+
 # <img src="https://user-images.githubusercontent.com/9198668/94664656-bb962600-033d-11eb-87f6-d26358650532.png" alt="Database" title="Database" xwidth="100" height="15" /> Database
 * [Getting Started][GettingStartedDB]
 
@@ -36,6 +42,12 @@
 [Roadmap]: https://github.com/Code-for-All/lockdown/wiki/Project-Roadmap
 [FAQ]: https://github.com/Code-for-All/lockdown/wiki/FAQ
 [About]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/About
+
+
+[GeneralConsiderations]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Dev-Guidelines
+[CICD]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/CI-CD-Guidelines
+[BackEnd]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Back-End-Guidelines
+[FrontEnd]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Front-End-Guidelines
 
 [GettingStartedDB]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/%5BBack-End%5D-Database-(DB)
 
