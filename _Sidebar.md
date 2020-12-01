@@ -49,7 +49,7 @@
 [BackEnd]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Back-End-Guidelines
 [FrontEnd]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Front-End-Guidelines
 
-[GettingStartedDB]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/%5BBack-End%5D-Database-(DB)
+[GettingStartedDB]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Database-(DB)
 
 
 [GettingStartedDEI]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/%5BBack-Office%5D-Data-Entry-Interface-(DEI)
