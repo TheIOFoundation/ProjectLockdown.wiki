@@ -3,8 +3,11 @@
 # <img src="https://user-images.githubusercontent.com/9198668/94669905-76292700-0344-11eb-8794-8902b5dde6e8.png" alt="Start" title="Start" xwidth="100" height="15" />  Start
 * [Home][home]
 * [How it works][HowItWorks]
+* [How to use][HowToUse]
 * [How to participate][HowParticipate]
 * [Voices from the Agora][VoicesFromTheAgora]
+* [Roadmap][Roadmap]
+* [FAQ][FAQ]
 * [About][About]
 
 # <img src="https://user-images.githubusercontent.com/9198668/100748587-75813f80-341e-11eb-8c03-7e5c89d311be.png" alt="Start" title="Dev Guidelines" xwidth="100" height="15" />  Dev Guidelines
@@ -46,11 +49,11 @@
 
 [home]: https://github.com/TheIOFoundation/ProjectLockdown/wiki
 [HowItWorks]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/How-it-works
-[HowToUse]: https://github.com/Code-for-All/lockdown/wiki/How-to-use
+[HowToUse]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/How-to-use
 [HowParticipate]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/How-to-participate
 [VoicesFromTheAgora]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Voices-from-the-Agora
-[Roadmap]: https://github.com/Code-for-All/lockdown/wiki/Project-Roadmap
-[FAQ]: https://github.com/Code-for-All/lockdown/wiki/FAQ
+[Roadmap]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Project-Roadmap
+[FAQ]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/FAQ
 [About]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/About
 
 
