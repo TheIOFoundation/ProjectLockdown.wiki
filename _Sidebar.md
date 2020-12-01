@@ -18,6 +18,7 @@
 
 # <img src="https://user-images.githubusercontent.com/9198668/94664656-bb962600-033d-11eb-87f6-d26358650532.png" alt="Database" title="Database" xwidth="100" height="15" /> Database
 * [Getting Started][GettingStartedDB]
+* [Schemas][Schemas]
 
 # <img src="https://user-images.githubusercontent.com/9198668/100782836-f3a60c00-3447-11eb-9273-1b65d8f020ff.jpg" alt="Back Office" title="Back Office" xwidth="100" height="15" /> Back Office
 * [Getting Started][GettingStartedBO]
@@ -71,7 +72,7 @@
 [DirectFeed]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Direct-Feed
 
 [GettingStartedDB]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Database-(DB)
-
+[Schemas]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Schemas
 
 [GettingStartedDEI]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Data-Entry-Interface-(DEI)
 
@@ -79,11 +80,10 @@
 [GettingStartedAPI]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Open-Data-API-(API)
 
 
-[GettingStartedMP]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Mapping-Platform-(MP)
+[GettingStartedMP]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Mapping-Platform-(MAP)
 
 
-[GettingStartedWEB]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/
-
+[GettingStartedWEB]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Website-(WEB)
 
 
 [Transparency]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#transparency--accountability
