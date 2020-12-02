@@ -24,6 +24,13 @@
 # Project Lockdown specific CI/CD Guidelines
 
 
+- GitHub Issues Templates
+
+
+- Pull Request Templates
+
+
+
 <a href="#top">Back to top</a>
 
 # Additional information
