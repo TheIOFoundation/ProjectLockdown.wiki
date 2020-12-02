@@ -4,12 +4,15 @@
 
 # Table of Contents
 1. [History](#History)
-2. [Engaged Individuals](#Engaged-Individuals)
-3. [Partner Network](#Partner-Network)
-4. [Awards](#Awards)
-5. [External Data Sources](#External-Data-Sources)
-6. [Acknowledgments](#Acknowledgments)
-7. [Attributions](#Attributions)
+2. [Project Principles](#Project-Principles)
+   - [Mission & Vision](#)
+   - [Values](#Values)
+3. [Engaged Individuals](#Engaged-Individuals)
+4. [Partner Network](#Partner-Network)
+5. [Awards](#Awards)
+6. [External Data Sources](#External-Data-Sources)
+7. [Acknowledgments](#Acknowledgments)
+8. [Attributions](#Attributions)
 
 ***
 
@@ -18,6 +21,24 @@ Project Lockdown was born as an organic response to the COVID-19 pandemic crisis
 What started as an idea has transformed into a very active initiative bringing together dozens of engaged individuals and organizations, forming a team of over 50 citizens passionate about the future of Human and Digital Rights worldwide.
 
 <a href="#top">Back to top</a>
+
+
+# Project Principles
+
+## Mission & Vision
+
+## Values
+Project Lockdown delivers its mission through the observance of the following values:
+- Community<br/>
+Because upholding Human and Digital Rights is a global endeavor that requires the active participation of everyone.
+
+- Accountability<br/>
+Because for a project of this nature to be reliable and meaningful, it requires<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- that its data is of high quality and fully transparent in its sources, methodology and representation<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- that it provides adequate means of community feedback
+
+- Impact<br/>
+Because we recognize the importance of preserving and protecting our own Rights through public awareness by inspiring organizations and individuals to be active agents of change.
 
 
 # Engaged Individuals
