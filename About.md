@@ -5,7 +5,8 @@
 # Table of Contents
 1. [History](#History)
 2. [Project Principles](#Project-Principles)
-   - [Mission & Vision](#)
+   - [Mission](#Mission)
+   - [Vision](#Vision)
    - [Values](#Values)
 3. [Engaged Individuals](#Engaged-Individuals)
 4. [Partner Network](#Partner-Network)
@@ -25,7 +26,11 @@ What started as an idea has transformed into a very active initiative bringing t
 
 # Project Principles
 
-## Mission & Vision
+## Mission
+Ensure the observance of Human and Digital Rights through the analysis of worldwide policies.
+
+## Vision
+A world where Project Lockdown is not needed.
 
 ## Values
 Project Lockdown delivers its mission through the observance of the following values:
