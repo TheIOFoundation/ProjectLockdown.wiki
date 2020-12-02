@@ -12,6 +12,7 @@
 
 # <img src="https://user-images.githubusercontent.com/9198668/100748587-75813f80-341e-11eb-8c03-7e5c89d311be.png" alt="Start" title="Dev Guidelines" xwidth="100" height="15" />  Dev Guidelines
 * [General considerations][GeneralConsiderations]
+* [Code of Conduct][CodeOfConduct]
 * [CI/CD][CICD]
 * [Documenting][Documenting]
 * [Back End][BackEnd]
@@ -62,6 +63,7 @@
 
 
 [GeneralConsiderations]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Dev-Guidelines
+[CodeOfConduct]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Code-of-Conduct
 [CICD]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/CI-CD-Guidelines
 [Documenting]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Documenting
 [BackEnd]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Back-End-Guidelines
