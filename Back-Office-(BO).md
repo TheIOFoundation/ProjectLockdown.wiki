@@ -12,7 +12,6 @@
 3. [General overview of the module](#general-overview-of-the-module)
 4. [Accessing the module](#accessing-the-module)
 5. [Contributing](#contributing)
-6. [More information](#more-information)
 
 
 ***
@@ -61,12 +60,6 @@ https://github.com/TheIOFoundation/ProjectLockdown/issues?q=is%3Aopen+is%3Aissue
 
 Upcoming tasks that are being prepared  (Labels: Module:BO + Stage: Not Ready)
 https://github.com/TheIOFoundation/ProjectLockdown/issues?q=is%3Aopen+is%3Aissue+label%3A%22Module%3A+BO%22+label%3A%22Stage%3A+Not+Ready%22
-
-<a href="#top">Back to top</a>
-
-# More information
-For all the necessary information please refer to the technical documentation in the wiki:
-https://github.com/TheIOFoundation/ProjectLockdown/wiki/Back-Office-(BO)
 
 <a href="#top">Back to top</a>
 
