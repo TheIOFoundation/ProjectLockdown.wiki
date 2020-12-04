@@ -9,6 +9,18 @@
 3. [Project Lockdown specific Dev Guidelines](#Project-Lockdown-Specific-Dev-Guidelines)
 4. [Additional information](#Additional-Information)
 
+
+GitHub Issues
+Templates
+Labels
+Pinned Issues
+
+
+Pull Requests
+Templates
+
+
+
 ***
 
 # Abstract
