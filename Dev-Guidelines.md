@@ -14,7 +14,12 @@ GitHub Issues
 Templates
 Labels
 Pinned Issues
-
+When creating a new Feature
+- Create a Root Issue
+- List all subtasks as Tasks Markdown)
+- Create the necessary Issues for each task and populate them with the necessary information as per template.
+- Add the Issue # to the Root Issue
+(@@@ Look into automating this. Should be doable.)
 
 Pull Requests
 Templates
