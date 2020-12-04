@@ -11,9 +11,10 @@
 
 
 GitHub Issues
-Templates
-Labels
-Pinned Issues
+- Templates
+- Labels
+- Pinned Issues
+
 When creating a new Feature
 - Create a Root Issue
 - List all subtasks as Tasks Markdown)
@@ -22,7 +23,7 @@ When creating a new Feature
 (@@@ Look into automating this. Should be doable.)
 
 Pull Requests
-Templates
+- Templates
 
 
 
