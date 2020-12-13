@@ -9,6 +9,7 @@
 3. [Intended audience](#Intended-audience)
 X. [Labels](#labels)
 X. [Becoming a Project Member](#becoming-a-project-member)
+X. [External Collaborators](#external-collaborators)
 4. [What next?](#What-next)
 
 
@@ -22,6 +23,7 @@ X. [Becoming a Project Member](#becoming-a-project-member)
 
 ## Becoming a Project Member
 
+## External Collaborators
 
 ## Labels
 
