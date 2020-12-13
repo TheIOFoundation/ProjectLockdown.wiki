@@ -7,6 +7,17 @@
 1. [Introduction](#Introduction)
 2. [Background perspective](#Background-perspective)
 3. [Intended audience](#Intended-audience)
+
+X. [Issue Labels](#issue-labels)
+
 4. [What next?](#What-next)
 
+
+
+
 ***
+
+
+
+# Issue Labels
+
