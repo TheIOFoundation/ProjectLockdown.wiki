@@ -8,7 +8,7 @@
 2. [Background perspective](#Background-perspective)
 3. [Intended audience](#Intended-audience)
 
-X. [Issue Labels](#issue-labels)
+X. [Labels](#labels)
 
 4. [What next?](#What-next)
 
@@ -19,5 +19,5 @@ X. [Issue Labels](#issue-labels)
 
 
 
-# Issue Labels
+# Labels
 
