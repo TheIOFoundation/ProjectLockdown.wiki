@@ -7,17 +7,21 @@
 1. [Introduction](#Introduction)
 2. [Background perspective](#Background-perspective)
 3. [Intended audience](#Intended-audience)
-
 X. [Labels](#labels)
-
+X. [Becoming a Project Member](#becoming-a-project-member)
 4. [What next?](#What-next)
+
+
+
+
 
 
 
 
 ***
 
+## Becoming a Project Member
 
 
-# Labels
+## Labels
 
