@@ -10,6 +10,8 @@
 X. [Labels](#labels)
 X. [Becoming a Project Member](#becoming-a-project-member)
 X. [External Collaborators](#external-collaborators)
+X. [Teams](#Teams)
+
 4. [What next?](#What-next)
 
 
@@ -27,3 +29,5 @@ X. [External Collaborators](#external-collaborators)
 
 ## Labels
 
+
+## Teams
