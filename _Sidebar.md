@@ -12,7 +12,7 @@
 
 # <img src="https://user-images.githubusercontent.com/9198668/100748587-75813f80-341e-11eb-8c03-7e5c89d311be.png" alt="Start" title="Dev Guidelines" xwidth="100" height="15" />  Dev Guidelines
 * [General considerations][GeneralConsiderations]
-* [Code of Conduct][CodeOfConduct]
+* [Project Architecture][ProjectArchitecture]
 * [CI/CD][CICD]
 * [Documenting][Documenting]
 * [Back End][BackEnd]
@@ -48,6 +48,7 @@
 * [Getting Started][GettingStartedWEB]
 
 # <img src="https://user-images.githubusercontent.com/9198668/94669909-775a5400-0344-11eb-87dc-2d8473ab44a4.png" alt="Policies" title="Policies" xwidth="100" height="15" /> Policies
+* [Code of Conduct][CodeOfConduct]
 * [Transparency][Transparency]
 * [Territories][Territories]
 * [Sources][Sources]
@@ -64,7 +65,7 @@
 
 
 [GeneralConsiderations]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Dev-Guidelines
-[CodeOfConduct]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Code-of-Conduct
+[ProjectArchitecture]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Project-Architecture
 [CICD]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/CI-CD-Guidelines
 [Documenting]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Documenting
 [BackEnd]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Back-End-Guidelines
@@ -95,7 +96,7 @@
 
 [GettingStartedWEB]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Website-(WEB)
 
-
+[CodeOfConduct]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Code-of-Conduct
 [Transparency]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#transparency--accountability
 [Territories]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#territories
 [Sources]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#sources
