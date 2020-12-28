@@ -10,7 +10,28 @@
 4. [Additional information](#Additional-Information)
 
 
-GitHub Issues
+
+# Project Organization
+
+## General considerations
+
+## Milestones
+
+Projects in TIOF use Milestones to establish relevant deadlines in order to structure their implementation.
+
+Milestones are created and maintained by:
+- TIOF Management
+- Project Managers
+
+Milestones are organized in 2 levels:
+- Organization-wide
+  These Milestones apply across all the organization and are to be observed mainly by TIOF's organization core as well as Project Managers.
+
+- Project-wide
+  These Milestones apply specifically to a given TIOF Project and are to be observed by all Project's Teams.
+
+
+## GitHub Issues
 - Templates
 - Labels
 - Pinned Issues
