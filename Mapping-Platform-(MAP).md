@@ -4,6 +4,15 @@
 
 ## DOCUMENTATION STAGE: WIP - This documentation page is still a work in progress.
 
+
+
+For UXUI technical information as well as other diagrams, please refer to this Figma board:
+[MAP](https://www.figma.com/file/aqMv7PnA2WXUabC5mT1Vvs/PROD-MAP-v2?node-id=0%3A1)
+
+
+
+
+
 # Project Lockdown: Mapping Platform module
 
 # Table of Contents
@@ -105,13 +114,6 @@ Available TLDs (per Region)
 <img src="https://user-images.githubusercontent.com/9198668/85293210-9d639300-b4cf-11ea-9874-ad7361de822d.png" alt="TLD areas on mobile" title="TLD areas on mobile" xwidth="100" xheight="100" />
 
 <a href="#top">Back to top</a>
-
-
-
-
-
-For UXUI technical information as well as other diagrams, please refer to this Figma board:
-[MAP](https://www.figma.com/file/aqMv7PnA2WXUabC5mT1Vvs/PROD-MAP-v2?node-id=0%3A1)
 
 
 
