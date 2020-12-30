@@ -109,6 +109,15 @@ Available TLDs (per Region)
 
 
 
+
+For UXUI technical information as well as other diagrams, please refer to this Figma board:
+[MAP](https://www.figma.com/file/aqMv7PnA2WXUabC5mT1Vvs/PROD-MAP-v2?node-id=0%3A1)
+
+
+
+
+
+
 # Embedding
 
 The mapping interface has also been designed so that it can be embedded in other websites and allowing a full customization of the user interface to integrate seamlessly with its host environment.
