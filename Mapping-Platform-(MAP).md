@@ -4,7 +4,8 @@
 
 ## DOCUMENTATION STAGE: WIP - This documentation page is still a work in progress.
 
-
+For API Endpoints documentation, please refer to this Stoplight page::
+[API](https://theiofoundation.stoplight.io/docs/projectlockdown/docs/index.md)
 
 For UXUI technical information as well as other diagrams, please refer to this Figma board:
 [MAP](https://www.figma.com/file/aqMv7PnA2WXUabC5mT1Vvs/PROD-MAP-v2?node-id=0%3A1)
