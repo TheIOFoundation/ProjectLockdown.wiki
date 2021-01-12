@@ -98,7 +98,7 @@
 
 [GettingStartedWEB]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Website-(WEB)
 
-[CodeOfConduct]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Code-of-Conduct
+[CodeOfConduct]: https://github.com/TheIOFoundation/TIOF/wiki/Code-of-Conduct
 [Transparency]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#transparency--accountability
 [Territories]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#territories
 [Sources]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#sources
