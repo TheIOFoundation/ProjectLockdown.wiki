@@ -49,7 +49,7 @@
 * [Getting Started][GettingStartedWEB]
 
 # <img src="https://user-images.githubusercontent.com/9198668/94669909-775a5400-0344-11eb-87dc-2d8473ab44a4.png" alt="Policies" title="Policies" xwidth="100" height="15" /> Policies
-* [Code of Conduct][CodeOfConduct]
+* [Code of Conduct [>TIOF]][CodeOfConduct]
 * [Transparency][Transparency]
 * [Territories][Territories]
 * [Sources][Sources]
