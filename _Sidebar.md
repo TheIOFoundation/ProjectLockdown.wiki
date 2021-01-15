@@ -28,6 +28,7 @@
 # <img src="https://user-images.githubusercontent.com/9198668/100782836-f3a60c00-3447-11eb-9273-1b65d8f020ff.jpg" alt="Back Office" title="Back Office" xwidth="100" height="15" /> Back Office
 * [Getting Started][GettingStartedBO]
 * [Sources][Sources]
+* [Data Lifecycle][DataLifecycle]
 
 # <img src="https://user-images.githubusercontent.com/9198668/100782824-f143b200-3447-11eb-9eb1-c4dcf06b83d7.jpg" alt="Funnels" title="Funnels" xwidth="100" height="15" /> Funnels
 * [Getting Started][GettingStartedFunnels]
@@ -76,6 +77,7 @@
 
 [GettingStartedBO]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Back-Office-(BO)
 [Sources]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Sources
+[DataLifecycle]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Data-Lifecycle
 
 [GettingStartedFunnels]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Funnels
 [Insourcing]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Insourcing
