@@ -15,6 +15,8 @@ X. [Teams](#Teams)
 X. [Issues](#Issues)
 4. [What next?](#What-next)
 
+
+X. [Project Meetings](#Project-Meetings)
 ***
 
 # Introduction
@@ -83,6 +85,14 @@ A complete list of Labels and their usage can be found on the wiki:
 
 
 ## Teams
+
+
+## Project Meetings
+Recordings of Project Lockdown meetings are publicly available here:
+https://drive.google.com/drive/folders/1byWldhm6uuernfmHD12jOXT1tM4E43-6?usp=sharing
+
+Note: We are slowly implementing this element of Accountability in our processes. Please be patient until we have it fully operational.
+
 
 
 ## Tasks flow
