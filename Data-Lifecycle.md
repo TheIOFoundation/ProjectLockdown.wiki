@@ -24,3 +24,11 @@ https://www.figma.com/file/8hZMv4ks9lrrl1K0uGfEKx/%5BPROD%5D-DataSet-Layers-(DSL
 Help grow this Wiki!
 Need: Design >> Link to the Issue
 
+
+
+# Data States:
+
+## RAW Data
+
+## Snapshot Data
+
