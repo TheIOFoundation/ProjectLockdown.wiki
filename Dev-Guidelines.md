@@ -43,6 +43,13 @@ When creating a new Feature
 - Add the Issue # to the Root Issue
 (@@@ Look into automating this. Should be doable.)
 
+
+Issues: For each Task, indicate the # corresponding to the Issue that will implement it
+
+Automation need:
+- To create Issues based on Task Lists
+- To add (#TBC) when a Task item doesn't have and Issue associated
+
 Pull Requests
 - Templates
 
