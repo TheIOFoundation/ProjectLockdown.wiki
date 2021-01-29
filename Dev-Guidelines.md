@@ -106,7 +106,21 @@ Source: https://stackoverflow.com/questions/14221579/how-do-i-add-comments-to-pa
 
 # Project Lockdown specific Dev Guidelines
 
-- PLD Labels
+Issues:
+* PLD Labels
+
+Code:
+* [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) (Don't repeat yourself)
+* [KISS](https://en.wikipedia.org/wiki/KISS_principle) (Keep it simple, stupid)
+* Scout rule. Leave the campground cleaner than you found it.
+* Always fix the root cause of the problem instead of symptoms treatment.
+* Be consistent. If you do something a certain way, do all similar things in the same way.
+* Use explanatory, unambigous names
+* Replace magic numbers with named constants.
+* Make functions small, do one thing
+* Use components' composition to make components smaller [react example](https://reactjs.org/docs/thinking-in-react.html)
+
+Most of the rules where taken from this summary of "Clean Code" - the book: https://gist.github.com/wojteklu/73c6914cc446146b8b533c0988cf8d29
 
 
 <a href="#top">Back to top</a>
