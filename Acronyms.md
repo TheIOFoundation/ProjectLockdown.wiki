@@ -4,6 +4,8 @@
 
 **DEI**: Data Entry Interface _(a more direct interface for importing data into database, to be removed)_
 
+**DF**: Direct Feed
+
 **DSL**: Data Set Layer 
 
 **MAP**: the frontend application that renders data onto Mapbox map
