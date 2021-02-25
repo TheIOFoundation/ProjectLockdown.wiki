@@ -7,13 +7,13 @@
 
 
 
-🔸 **Q: **
+🔸 **Q: Do you have any information brochure?**
 
-**A:** 
+**A:** Yes, you can find it here.
+@@@
 
 
-
-## FAQ
+## On the Project Lockdown Initiative
 
 🔸 **Q: How would you define your initiative in a nutshell?**
 
@@ -46,57 +46,52 @@ You can find more information [here](https://github.com/TheIOFoundation/ProjectL
 
 
 
-🔸 **Q: **
+🔸 **Q: Do you have any information brochure?**
 
-**A:** 
+**A:** Yes, you can find it here.
+@@@
 
-🔸 **Q: **
+🔸 **Q: Do you have an introductory video?**
 
-**A:** 
+**A:** Yes, you can find it here.
+@@@
 
-🔸 **Q: **
+🔸 **Q: Do you have a Comms Kit / Media Kit / Press Kit?**
 
-**A:** 
+**A:** Yes, you can find it [here](https://TIOF.Clicl/PLDAboutUs).
 
-🔸 **Q: **
+🔸 **Q: Which Rights do you monitor?**
 
-**A:** 
+**A:** Project Lockdown is committed to ensure the observance of both Human and Digital Rights, based on well established international treaties.
 
-🔸 **Q: **
+Examples of these are:
+- The Universal Declaration of Human Rights (UDHR)
+- The UN Guiding Principles on Business and Human Rights (UN GP BHR)
 
-**A:** 
+As the platform grows, we will incorporate more of them.
 
-🔸 **Q: **
 
-**A:** 
+🔸 **Q: Who can join Project Lockdown?**
 
-🔸 **Q: **
+**A:** Anyone who has a passion for protecting Digital and Human Rights can be a part of Project Lockdown! By volunteering with us, you can help create a positive impact in the global conversation on Human and Digital Rights. 
 
-**A:** 
+During your time in the project, you will:
+- Become a member of a global team making possible a unique project 
+- Learn more about Human and Digital Rights
+- Receive training in relevant areas according to their assigned responsibilities, ranging from project management, development tools, design concepts and many more.
 
-🔸 **Q: **
 
-**A:** 
 
-🔸 **Q: **
+🔸 **Q: How can I join Project Lockdown? **
 
-**A:** 
+**A:** To join Project Lockdown, please visit our list of position descriptions in our project repository where you can find all of our needs and the next steps.
+@@@
 
-🔸 **Q: **
+🔸 **Q: Can my organization partner with you in the Internship Program?**
 
-**A:** 
+**A:** By all means!
+Please reach out to us through this [form](https://TIOF.Click/PLDEoIOrg).
 
-🔸 **Q: **
-
-**A:** 
-
-🔸 **Q: **
-
-**A:** 
-
-🔸 **Q: **
-
-**A:** 
 
 🔸 **Q: **
 
@@ -161,6 +156,36 @@ You can find more information [here](https://github.com/TheIOFoundation/ProjectL
 🔸 **Q: **
 
 **A:** 
+
+🔸 **Q: **
+
+**A:** 
+
+🔸 **Q: **
+
+**A:** 
+
+🔸 **Q: **
+
+**A:** 
+
+🔸 **Q: **
+
+**A:** 
+
+🔸 **Q: **
+
+**A:** 
+
+🔸 **Q: **
+
+**A:** 
+
+
+
+## On Project Lockdown Data
+
+
 
 🔸 **Q: **
 
