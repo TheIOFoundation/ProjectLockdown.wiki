@@ -54,7 +54,7 @@
 * [Transparency][Transparency]
 * [Territories][Territories]
 * [Sources][Sources]
-* [Data & Privacy][Data & Privacy]
+* [Data & Privacy [>TIOF]][Data & Privacy]
 
 [home]: https://github.com/TheIOFoundation/ProjectLockdown/wiki
 [HowItWorks]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/How-it-works
