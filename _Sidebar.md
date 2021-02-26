@@ -1,7 +1,7 @@
 <a href="https://www.cloudflare.com/galileo/"><img src ="https://user-images.githubusercontent.com/9198668/93510632-1c902800-f954-11ea-9c99-16331c5ea723.png" /></a>
 
 # <img src="https://user-images.githubusercontent.com/9198668/94669905-76292700-0344-11eb-8794-8902b5dde6e8.png" alt="Start" title="Start" xwidth="100" height="15" />  Start
-* [Home][home]
+* [Home][Home]
 * [How it works][HowItWorks]
 * [How to use][HowToUse]
 * [How to participate][HowParticipate]
@@ -50,13 +50,16 @@
 * [Getting Started][GettingStartedWEB]
 
 # <img src="https://user-images.githubusercontent.com/9198668/94669909-775a5400-0344-11eb-87dc-2d8473ab44a4.png" alt="Policies" title="Policies" xwidth="100" height="15" /> Policies
-* [Code of Conduct [>TIOF]][CodeOfConduct]
-* [Transparency][Transparency]
-* [Territories][Territories]
-* [Sources][Sources]
-* [Data & Privacy [>TIOF]][Data & Privacy]
+* [Summary][PoliciesSummary]
+* [Code of Conduct [>TIOF]][PoliciesCodeOfConduct]
+* [Data & Privacy [>TIOF]][PoliciesDataPrivacy]
+* [Media [>TIOF]][PoliciesMedia]
+* [Transparency][PoliciesTransparency]
+* [Territories][PoliciesTerritories]
+* [Sources][PoliciesSources]
 
-[home]: https://github.com/TheIOFoundation/ProjectLockdown/wiki
+
+[Home]: https://github.com/TheIOFoundation/ProjectLockdown/wiki
 [HowItWorks]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/How-it-works
 [HowToUse]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/How-to-use
 [HowParticipate]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/How-to-participate
@@ -100,9 +103,12 @@
 
 [GettingStartedWEB]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Website-(WEB)
 
-[CodeOfConduct]: https://github.com/TheIOFoundation/TIOF/wiki/Code-of-Conduct
-[Transparency]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#transparency--accountability
-[Territories]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#territories
-[Sources]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#sources
-[Data & Privacy]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#data--privacy
+[PoliciesSummary]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies
+[PoliciesCodeOfConduct]: https://github.com/TheIOFoundation/TIOF/wiki/Code-of-Conduct
+[PoliciesDataPrivacy]: https://github.com/TheIOFoundation/TIOF/wiki/Data-&-Privacy-Policy
+[PoliciesMedia]: https://github.com/TheIOFoundation/TIOF/wiki/Media-Policy
+
+[PoliciesTransparency]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#transparency--accountability
+[PoliciesTerritories]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#territories
+[PoliciesSources]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#sources
 
