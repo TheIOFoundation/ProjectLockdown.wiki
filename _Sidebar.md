@@ -8,6 +8,7 @@
 * [Voices from the Agora][VoicesFromTheAgora]
 * [Roadmap][Roadmap]
 * [FAQ][FAQ]
+* [Media Kit][MediaKit]
 * [About][About]
 
 # <img src="https://user-images.githubusercontent.com/9198668/100748587-75813f80-341e-11eb-8c03-7e5c89d311be.png" alt="Start" title="Dev Guidelines" xwidth="100" height="15" />  Dev Guidelines
@@ -67,7 +68,7 @@
 [Roadmap]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Project-Roadmap
 [FAQ]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/FAQ
 [About]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/About
-
+[MediaKit]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Media-Kit
 
 [GeneralConsiderations]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Dev-Guidelines
 [ProjectArchitecture]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Project-Architecture
