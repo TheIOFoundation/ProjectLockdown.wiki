@@ -55,6 +55,7 @@
 * [Code of Conduct [>TIOF]][PoliciesCodeOfConduct]
 * [Data & Privacy [>TIOF]][PoliciesDataPrivacy]
 * [Media [>TIOF]][PoliciesMedia]
+* [Security [>TIOF]][PoliciesSecurity]
 * [Transparency][PoliciesTransparency]
 * [Territories][PoliciesTerritories]
 * [Sources][PoliciesSources]
@@ -112,4 +113,4 @@
 [PoliciesTransparency]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#transparency--accountability
 [PoliciesTerritories]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#territories
 [PoliciesSources]: https://github.com/TheIOFoundation/ProjectLockdown/wiki/Policies#sources
-
+[PoliciesSecurity]: https://github.com/TheIOFoundation/TIOF/wiki/Security-Policy
