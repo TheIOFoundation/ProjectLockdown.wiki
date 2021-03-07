@@ -9,8 +9,6 @@
    - [Name](#name)
    - [Mission & Vision](#mission--vision)
    - [Values](#values)
-   - [The advocacy](#the-advocacy)
-   - [TIOF's Principles](#tiofs-principles)
 3. [Contents](#contents)
    - [Descriptions](#descriptions)
    - [Logos](#logos)
@@ -20,66 +18,39 @@
 4. [TIOF Projects](#tiof-projects)
 
 # About
-The Media Kit is a subset of the [Project Identity](https://github.com/TheIOFoundation/TIOF/wiki/Project-Identity) document targeted for the use on Media channels by TIOF members and external parties.
+This document defines all the necessary elements that conform Project Lockdown's Project Identity, and their use on Media Channels, by either TIOF members or external parties. It is a reference document to which all Project Lockdown productions, either for internal or external use, must refer and adhere. For any doubts, please contact Team Comms.
+
+Summary documents for Project Lockdown's [Project Identity - Light Mode](https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Style%20Guide%20-%20Light%20Mode%20ENG%20v1.0.pdf) and [Project Identity - Dark Mode](https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Style%20Guide%20-%20Dark%20Mode%20ENG%20v1.0.pdf) are also available.
 
 <a href="#top">Back to top</a>
 
 # Concepts
 
 ## Name
-The following forms are authorized when referring to The IO Foundation:
+The following forms are authorized when referring to Project Lockdown:
 
-* The IO Foundation
-* TIOF
+* Project Lockdown
+* PLD
 
 <a href="#top">Back to top</a>
 
 ## Mission & Vision
-The following are the official formulations of The IO Foundation's Mission & Vision:
+The following are the official formulations of Project Lockdown's Mission & Vision:
 
-> Mission: To promote, protect and provide solutions for Digital Rights.
+> Mission: Ensure the observance of Human and Digital Rights through the analysis of worldwide policies.
 
-> Vision: A world where Human Rights and Digital Rights are one and the same.
+> Vision: A world where Project Lockdown is not needed.
 
 <a href="#top">Back to top</a>
 
 ## Values
-The IO Foundation delivers its mission through the observance of the following values:
+Project Lockdown adheres to the same values as The IO Foundation to delivers its mission:
 
 > **Community**: Because upholding Human and Digital Rights is a global endeavor that requires the active participation of everyone.
+
 > **Accountability:** 
+
 > **Impact:** Because we recognize the importance of preserving and protecting our own Rights through public awareness by inspiring organizations and individuals to be active agents of change.
-
-<a href="#top">Back to top</a>
-
-## The advocacy
-The IO Foundation's advocacy is labelled as Data-Centric Digital Rights. The following forms are to be used internally in TIOF and highly encouraged when referring to the advocacy:
-* Data-Centric Digital Rights
-* DCDR
-
-<a href="#top">Back to top</a>
-
-### Iconography
-While there is currently no agreed-upon iconography for the Data-Centric Digital Rights, The IO Foundation uses the following assets:
-**[WIP]**
-
-<a href="#top">Back to top</a>
-
-## TIOF's Principles
-The following are the official formulations of 3 Principles that The IO Foundation puts forward to guide technologist in their role as NextGen Rights defenders.
-
-> I Am My Data: 
-
-> End Remedy: 
-
-> Rights By Design: 
-
-**[WIP]**
-
-<a href="#top">Back to top</a>
-
-### Iconography
-**[WIP]**
 
 <a href="#top">Back to top</a>
 
@@ -87,49 +58,47 @@ The following are the official formulations of 3 Principles that The IO Foundati
 # Contents
 
 ## Descriptions
-The following are the official definitions to be used when describing or referencing The IO Foundation and its advocacy. A number of variations are provided in an attempt to fit different character limitations.
+The following are the official definitions to be used when describing or referencing Project Lockdown. A number of variations are provided in an attempt to fit different character limitations.
 
 <a href="#top">Back to top</a>
 
 ### Full version
-The IO Foundation (TIOF) is a global for-impact NGO advocating for Data-Centric Digital Rights. Born from a fundamental concern about the state of Digital Rights in the world, its mission is to promote, _protect and provide solutions for Digital Rights_, thus aiming to bridge technological and humanitarian perspectives. As data becomes an increasingly powerful economic, political, and social force, _programmers are emerging as the next generation of human rights defenders_. There remains, however, a limited international understanding of the impact of technology on Human and Digital Rights. Following its vision of _a world where Human Rights and Digital Rights are one and the same_, TIOF aims to raise awareness of the importance of Digital Rights in collaboration with all stakeholders, from civil society, programmer communities, bodies of governance and corporate.
+
 
 <a href="#top">Back to top</a>
 
 ### Mini 1
-TIOF is a nonprofit advocating for Data-Centric Digital Rights (DCDR) aiming to ensure a more transparent and solid approach to Rights from a technical standards perspective.
+
 
 <a href="#top">Back to top</a>
 
 ### Mini 2
-The IO Foundation (TIOF) is a for-impact NGO advocating for Data-Centric Digital Rights to establish a more solid approach from a technical standards perspective and to raise awareness on the critical role of programmers as the next generation of Human and Digital Rights defenders.
+
 
 <a href="#top">Back to top</a>
 
 ### Mini 3
-The IO Foundation (TIOF) is a for-impact NGO advocating for Data-Centric Digital Rights (DCDR) to establish a more solid approach from a technical standards perspective and seek to prevent misuse of user data in our digital societies.
+
 
 <a href="#top">Back to top</a>
 
 ### Mini 4
-The IO Foundation (TIOF) is a global nonprofit advocating for Data-Centric Digital Rights, born out of a fundamental concern on the future of digital communities, both in their governance and implementation, and the critical role of programmers as digital architects.
+
 
 <a href="#top">Back to top</a>
 
 ### X < 160 characters
-The IO Foundation (TIOF) is a for-impact NGO advocating for Data-Centric Digital Rights (DCDR) to establish a more solid approach from a technical standards perspective.
+
 
 <a href="#top">Back to top</a>
 
 ### Micro
-The IO Foundation is a nonprofit advocating for Data-Centric Digital Rights (DCDR).
+
 
 <a href="#top">Back to top</a>
 
 ## Logos
-The following are the official logos of The IO Foundation:
-
-### Category: Organization 
+The following are the official logos of Project Lockdown:
 
 |  **Name**  | TIOF Full Logo |  |  |  |
 |----------------|-------------------------------|-----------------------------|-------------------------------|-----------------------------|
@@ -152,7 +121,7 @@ The following are the official logos of The IO Foundation:
 
 
 ## Color palette
-The following are the official colors composiong The IO Foundation's color palette:
+The following are the official colors composing The IO Foundation's color palette:
 
 
 |        **Color**        |**Light gray**|**Dark gray**|**Light blue**|**Dark blue**|**Orange**|
@@ -181,12 +150,11 @@ To generate any new QR Codes, please refer to the [QR Codes Reference](https://g
 ## Tags
 The following are the official #Tags used by The IO Foundation in all of its Media Channels (as well as internally):
 
-#TIOF #TheIOFoundation #DCDR #DigitalHarms #DigitalRights #IamMyData #EndRemedy #RightsByDesign
+#ProjectLockdown #OurRights #GlobalRightsIndex #HumanRights #DigitalRights #TIOF
 
 Note: Each TIOF project has its own set of #Tags. Please refer to the corresponding project's Media Kit for their #Tags list.
 
 <a href="#top">Back to top</a>
-
 
 
 # TIOF Projects
@@ -199,94 +167,3 @@ The following is a list of TIOF's projects and a quick link to their correspondi
 
 
 <a href="#top">Back to top</a>
-
----
-
-
-
-# Descriptions
-
-## Full version
-
-
-## Mini 1
-
-
-## Mini 2
-
-
-## Mini 3
-
-
-## Mini 4
-
-
-## X < 160 characters
-
-
-## Micro
-
-
-TIOF 
-
-
-TIOF Team: See Canva folders for edits.
-
-
-
-# Logos
-
-
-
-## TIOF Color
-
-
-
-
-## TIOF B&W
-
-
-
-
-## QR Codes
-
-
-To generate any new QR Codes, please refer to the [QR Codes Reference](https://github.com/TheIOFoundation/TIOF/wiki/Project-Identity#qr-codes)
-
-
-## TIOF Principles
-
-
-
-
-# Tags
-
-
-## TIOF
-#TIOF #DCDR #DigitalRights #IamMyData #EndRemedy #RightsByDesign
-
-
-
-List all projects + Link here
-
-
-
-## Universal Declaration of Digital Rights (UDDR)
-
-
-
-## TechUp (TU)
-
-
-## BHR in Tech (BiT)
-
-
-
-## Project Lockdown (PLD)
-
-
-
-
-
-
----
