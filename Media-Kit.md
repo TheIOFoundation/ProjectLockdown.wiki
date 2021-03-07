@@ -121,25 +121,26 @@ The following are the official logos of Project Lockdown:
 
 
 ## Color palette
-The following are the official colors composing The IO Foundation's color palette:
+The following are the official colors composing Project Lockdowns's color palette:
 
 
-|        **Color**        |**Light gray**|**Dark gray**|**Light blue**|**Dark blue**|**Orange**|
-|----------------|-------------------------------|-----------------------------|-------------------------------|-----------------------------|-------------------------------|
-|  **Code**  | LG | DG | LB | DB | O |
-| **Sample** | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Light%20gray%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Dark%20gray%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Light%20blue%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Dark%20blue%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/TIOF/raw/main/Project%20Identity/Color%20Palette/%5BTIOF%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20Orange%20XXX%20v1.0.png" width ="50px" /> |
-| **R** | 137 | 78 | 102 | 80 | 247 |
-| **G** | 137 | 80 | 181 | 145 | 149 |
-| **B** | 142 | 86 | 197 | 158 | 82 |
-| **H** | 240 | 225 | 190 | 190 | 24 |
-| **S** | 2.2 | 4.9 | 45.0 | 32.8 | 91.2 |
-| **L** | 54.7 | 32.2 | 58.6 | 46.7 | 64.5 |
-| **Hex** | #89898E | #4E5056 | #66B5C5 | #50919F | #F79552 |
+|        **Theme Colors**        | | | 
+|----------------|-------------------------------|-----------------------------|
+|  **Code**  | DG1 | W | 
+| **Sample** | <img src="https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20%23333333%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20%23FFFFFF%20XXX%20v1.0.png" width ="50px" /> | 
+| **R** | 51 | 255 |
+| **G** | 51 | 255 |
+| **B** | 51 | 255 | 
+| **H** | 0 | 0 |
+| **S** | 0 | 0 |
+| **L** | 20 | 100 |
+| **Hex** | #333333 | #FFFFFF |
+
 
 <a href="#top">Back to top</a>
 
 ## QR Codes
-The following are the official QR Codes to link The IO Foundation's online resources:
+The following are the official QR Codes to link Project Lockdowns's online resources:
 
 **[WTI]**
 
@@ -148,7 +149,7 @@ To generate any new QR Codes, please refer to the [QR Codes Reference](https://g
 <a href="#top">Back to top</a>
 
 ## Tags
-The following are the official #Tags used by The IO Foundation in all of its Media Channels (as well as internally):
+The following are the official #Tags used by Project Lockdown in all of its Media Channels (as well as internally):
 
 #ProjectLockdown #OurRights #GlobalRightsIndex #HumanRights #DigitalRights #TIOF
 
