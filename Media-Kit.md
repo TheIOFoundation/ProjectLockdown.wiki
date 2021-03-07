@@ -126,7 +126,7 @@ The following are the official colors composing Project Lockdowns's color palett
 
 |        **Theme Colors**        | | | 
 |----------------|-------------------------------|-----------------------------|
-|  **Code**  | DG1 | W | 
+|  **Code**  | G1 | W | 
 | **Sample** | <img src="https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20%23333333%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20%23FFFFFF%20XXX%20v1.0.png" width ="50px" /> | 
 | **R** | 51 | 255 |
 | **G** | 51 | 255 |
@@ -135,6 +135,32 @@ The following are the official colors composing Project Lockdowns's color palett
 | **S** | 0 | 0 |
 | **L** | 20 | 100 |
 | **Hex** | #333333 | #FFFFFF |
+
+
+|        **Grey shades swatch**        |  |  |  |  |  | 
+|----------------|-------------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|
+|  **Code**  | G2 | G3 | G4 | G5 | G6 |
+| **Sample** | <img src="https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20%234F4F4F%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20%23828282%20XXX%20v1.0.png" width ="50px" /> |  <img src="https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20%23BDBDBD%20XXX%20v1.0.png" width ="50px" /> |  <img src="https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20%23E0E0E0%20XXX%20v1.0.png" width ="50px" /> |  <img src="https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20%23F2F2F2%20XXX%20v1.0.png" width ="50px" /> | 
+| **R** | 79 | 130 | 189 | 224 | 242 |
+| **G** | 79 | 130 | 189 | 224 | 242 |
+| **B** | 79 | 130 |  189 | 224 | 242 |
+| **H** | 0 | 0 | 0 | 0 | 0 |
+| **S** | 0 | 0 | 0 | 0 | 0 |
+| **L** | 31 | 51 | 74 | 88 | 95|
+| **Hex** | #4F4F4F | #828282 | #BDBDBD | #E0E0E0 | #F2F2F2|
+
+
+|        **Map and Infographics**        |  |  |  |  |  | 
+|----------------|-------------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|
+|  **Code**  | B1 | M1 | O1 | R1 | G7 |
+| **Sample** | <img src="https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20%237AAEFF%20XXX%20v1.0.png" width ="50px" /> | <img src="https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20%236FCF97%20XXX%20v1.0.png" width ="50px" /> |  <img src="https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20%23F2994A%20XXX%20v1.0.png" width ="50px" /> |  <img src="https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20%23EB5757%20XXX%20v1.0.png" width ="50px" /> |  <img src="https://github.com/TheIOFoundation/ProjectLockdown/raw/master/Project%20Identity/Color%20Palette/%5BTIOF%20PLD%5D%20Comms%20%5BP%5D%20Color%20Palette%20-%20%23CCCCCC%20XXX%20v1.0.png" width ="50px" /> | 
+| **R** | 122 | 111 | 242 | 235| 204 |
+| **G** | 174 | 201 | 153 | 87 | 204 |
+| **B** | 255 | 151 |  74 | 87 | 204 |
+| **H** | 217 | 145 | 28 | 0 | 0 |
+| **S** | 100 | 50 | 87 | 79 | 0 |
+| **L** | 74 | 62 | 62 | 63 | 80 |
+| **Hex** | #7AAEFF| #6FCF97| #F2994A| #EB5757| #CCCCCC |
 
 
 <a href="#top">Back to top</a>
