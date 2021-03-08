@@ -7,6 +7,7 @@
 1. [About](#about)
 2. [Concepts](#concepts)
    - [Name](#name)
+   - [Tagline](#tagline)
    - [Mission & Vision](#mission--vision)
    - [Values](#values)
 3. [Contents](#contents)
@@ -31,6 +32,13 @@ The following forms are authorized when referring to Project Lockdown:
 
 * Project Lockdown
 * PLD
+
+<a href="#top">Back to top</a>
+
+## Tagline
+The following is the official tagline of Project Lockdown:
+
+> Unlocking your Rights
 
 <a href="#top">Back to top</a>
 
