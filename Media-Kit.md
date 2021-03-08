@@ -10,7 +10,9 @@
    - [Tagline](#tagline)
    - [Mission & Vision](#mission--vision)
    - [Values](#values)
+   - [The Problem](#the-problem)
    - [Value Proposition](#value-proposition)
+   - [The Solution](#the-solution)
 3. [Contents](#contents)
    - [Descriptions](#descriptions)
    - [Logos](#logos)
@@ -63,6 +65,11 @@ Project Lockdown adheres to the same values as The IO Foundation to delivers its
 
 <a href="#top">Back to top</a>
 
+## The Problem
+Governments across the globe implement numerous interventions in the form of policies, many of them directly affecting citizens’ Human and/or Digital Rights.
+Access to these policies is not always straightforward; estimating the global status of Rights even less so. Understanding which policies are implemented and their impact in people’s Rights is crucial not only for the citizens themselves but also for journalists and Rights advocates. Inspired by the need for transparency and accountability, Project Lockdown is committed to providing citizens of the world with the tools they need to stay safe and informed.
+
+<a href="#top">Back to top</a>
 
 ## Value Proposition
 Project Lockdown adopts the following 2 core approaches to deliver its value proposition:
@@ -79,6 +86,16 @@ All core data points are devised based on their potential impact on a clearly de
 Combining official data and Rights-based data points enables Project Lockdown
 
 Disclaimer: The Global Rights Index is a current Goal for Project Lockdown (and thus a Work In Progress)
+
+## The Solution
+Maintaining a neutral and unbiased stance, Project Lockdown provides a detailed account of policies implemented by governments across the globe organized in thematic dataset layers, which respond to relevant crises, critical policies or global trends. 
+
+The data, which is obtained through official government pronouncements, enables the monitoring of the state of Rights worldwide and is made available through a responsive web and mobile mapping interface and an open data API.
+
+Project Lockdown takes a meticulous approach to collecting and synthesizing its data points in order to best serve users by encouraging a community approach that will champion transparency to maximize impact.
+
+The ensemble of the data collected is the foundation of the Global Rights Index, a monitoring indicator that provides a quick understanding of the state of Rights worldwide.
+
 
 
 # Contents
