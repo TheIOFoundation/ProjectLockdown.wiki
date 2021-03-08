@@ -89,6 +89,9 @@ The following are the official definitions to be used when describing or referen
 <a href="#top">Back to top</a>
 
 ### Full version
+Project Lockdown (an initiative from The IO Foundation) is a civic tech, interactive platform providing an overview of the state of Human and Digital Rights around the globe. It evaluates policies obtained from high quality sources that may impact their observance. It provides, among other tools, a layered map interface that allows for a visual representation of the policies adopted, assisting a broad range of stakeholders in understanding the global state of their Rights empowering them to become active agents of global change.
+
+The project is the result of the collaborative effort from a global network of partners and volunteers who are dedicating their time and resources to ensure that we do not degrade the Rights we currently enjoy while simultaneously preparing them to become a new generation of Rights defenders. It aims at providing an overview of the state Rights around the world to citizens and assisting journalists and civil society in their reporting and overseeing tasks.
 
 
 <a href="#top">Back to top</a>
@@ -109,17 +112,17 @@ The following are the official definitions to be used when describing or referen
 <a href="#top">Back to top</a>
 
 ### Mini 4
-
+Project Lockdown (an initiative from The IO Foundation) is a civic tech, interactive platform providing an overview of the state of Human and Digital Rights around the globe.
 
 <a href="#top">Back to top</a>
 
 ### X < 160 characters
-
+Project Lockdown is a civic tech, interactive platform providing an overview of the state of Human and Digital Rights around the globe.
 
 <a href="#top">Back to top</a>
 
 ### Micro
-
+An interactive platform providing an overview of the state of Rights around the globe.
 
 <a href="#top">Back to top</a>
 
