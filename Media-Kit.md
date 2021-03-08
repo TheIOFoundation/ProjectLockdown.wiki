@@ -10,6 +10,7 @@
    - [Tagline](#tagline)
    - [Mission & Vision](#mission--vision)
    - [Values](#values)
+   - [Value Proposition](#value-proposition)
 3. [Contents](#contents)
    - [Descriptions](#descriptions)
    - [Logos](#logos)
@@ -61,6 +62,23 @@ Project Lockdown adheres to the same values as The IO Foundation to delivers its
 > **Impact:** Because we recognize the importance of preserving and protecting our own Rights through public awareness by inspiring organizations and individuals to be active agents of change.
 
 <a href="#top">Back to top</a>
+
+
+## Value Proposition
+Project Lockdown adopts the following 2 core approaches to deliver its value proposition:
+
+* Data collected strictly from official sources
+Project Lockdown identifies official source documents that are originated by governments with the objective of only delivering data that has legal merit.
+
+Disclaimer: For a number of reasons, some of the current data on the COVID-19 NPIs dataset later was obtained from other sources. This situation is being resolved.
+
+* Rights-based core data points
+All core data points are devised based on their potential impact on a clearly defined Human or Digital Right. This unique approach provides insight over the impact of government policies in citizens' Rights.
+
+* Global Rights Index
+Combining official data and Rights-based data points enables Project Lockdown
+
+Disclaimer: The Global Rights Index is a current Goal for Project Lockdown (and thus a Work In Progress)
 
 
 # Contents
